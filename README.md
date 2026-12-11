@@ -1,2 +1,2 @@
 # Apple-Financial-Analysis
-Evaluating financial performance of Appleagainst the industry average 
+Evaluating financial performance of Apple against the industry average 
