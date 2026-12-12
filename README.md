@@ -2,9 +2,8 @@ AppleDot Ltd - Financial Performance Evaluation
 Business Finance Internship Project 2
 
 1. Project Overview
-This project evaluates the financial performance of AppleDot Ltd, a fictional company operating in the consumer electronics industry, by comparing its financial ratios against industry averages.
 
-The analysis focuses on the financial year ended 31 December 2025, using the company's income statement, balance sheet and supplementary financial information.
+This project evaluates the financial performance of AppleDot Ltd, a fictional company operating in the consumer electronics industry, by comparing its financial ratios against industry averages. The analysis focuses on the financial year ended 31 December 2025, using the company's income statement, balance sheet and supplementary financial information.
 
 2. Project Objectives
 
